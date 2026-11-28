@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://benxk153ekouq"]
+
+[ext_resource type="Script" uid="uid://btvqye7oa2ker" path="res://World.gd" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://dawa5pyoq5t41" path="res://CameraPan.gd" id="2_0xm2m"]
+
+[node name="World" type="Node2D" unique_id=675187338]
+script = ExtResource("1_ig7tw")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1078308341]
+position = Vector2(25000, -20000)
+script = ExtResource("2_0xm2m")

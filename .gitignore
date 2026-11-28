@@ -1,0 +1,12 @@
+# Virtual environments
+venv/
+.venv/
+env/
+# Data
+data/
+# Godot
+game/.godot/
+game/chunks/
+#python
+__pycache__/
+*.py[cod]
