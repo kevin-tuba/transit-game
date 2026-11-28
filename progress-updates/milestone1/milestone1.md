@@ -115,3 +115,7 @@ A performance-first transit management game for Ubuntu/Linux, inspired by the mo
 ### Next steps
 - Milestone 2 (one bus, one line): bake a road graph with shared junction nodes and edge lengths, add stop placement that snaps to the graph, run A* and move a bus along the path. The bake script needs the graph addition first.
 - Later: re-bake on the wider GTA-Kitchener-Hamilton area (-80.65,43.15,-79.10,43.95, origin -80.65, 43.15). Update the origin and camera start when you do, and keep the zoom clamp.
+
+### Demo video
+https://github.com/user-attachments/assets/12fda2f7-019a-411f-8b02-f9ce190a7b88
+
