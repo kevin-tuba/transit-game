@@ -1,0 +1,7 @@
+# tools/bake/requirements.txt
+osmium>=3.7        # OSM parsing (the "pyosmium" project)
+shapely>=2.0       # geometry, simplification
+pyproj>=3.6        # lat/lon to metres
+numpy>=1.26        # arrays for chunk building
+pytest>=8.0        # tests
+ruff>=0.5          # lint and format

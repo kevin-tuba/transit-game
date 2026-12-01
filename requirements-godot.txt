@@ -1,0 +1,2 @@
+# requirements-dev.txt
+gdtoolkit>=4.0     # gdformat and gdlint for Godot 4
